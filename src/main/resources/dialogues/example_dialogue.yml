@@ -1,0 +1,8 @@
+greeting: #root node/id of the dialogue all of them need this, this also means you can have multiple dialogues in one file
+  type: random
+  lines:
+    - "Hi there!"
+    - "Who are you?"
+    - "Fuck you"
+    - "Happy Birthday"
+    - "I hate you >:("

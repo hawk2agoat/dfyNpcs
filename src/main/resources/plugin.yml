@@ -1,0 +1,16 @@
+name: dfyNpcs
+version: '1.0-SNAPSHOT'
+main: net.dungeonfy.dfyNpcs.Main
+api-version: '1.21'
+prefix: dfyNpcs
+authors: [ staddr ]
+description: some plugin for npcs idk dude
+commands:
+  npc:
+    description: general NPC command
+    usage: /npc
+    permission: npc.admin
+  dialogue:
+    description: general dialogue command
+    usage: /dialogue
+    permission: npc.admin
